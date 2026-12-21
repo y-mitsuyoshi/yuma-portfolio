@@ -218,6 +218,27 @@
                 ランダムな雑談テーマを生成するWebアプリ。会話のきっかけに困ったときに便利です。
               </p>
             </a>
+
+            <!-- cairn -->
+            <a
+              href="https://cairn-web.uma-core-edge.workers.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="overview-card"
+            >
+              <div
+                class="w-16 h-16 bg-amber-100 rounded-xl flex items-center justify-center mb-6 mx-auto"
+              >
+                <font-awesome-icon
+                  icon="database"
+                  class="text-amber-600 text-2xl"
+                />
+              </div>
+              <h4 class="text-xl font-semibold text-slate-800 mb-4">cairn</h4>
+              <p class="text-slate-600">
+                Rust製の高速なネイティブデスクトップDBクライアント。26種類のデータベースに対応し、Windows・macOS・Linuxで使えるオープンソースソフトウェア。
+              </p>
+            </a>
           </div>
         </div>
       </div>
