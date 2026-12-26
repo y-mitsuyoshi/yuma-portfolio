@@ -252,8 +252,12 @@
                     要件定義〜リリースまで一貫対応、新規パッケージ開発主導
                   </li>
                   <li>
-                    <strong>資格</strong> - Google Cloud Professional Cloud
-                    Architect / Generative AI Leader（2026年取得）
+                    <span>
+                      <strong>資格</strong> - Google Cloud 認定資格<br />
+                      Professional Cloud Architect（2026年8月取得） / Generative
+                      AI Leader（2026年11月取得） / Professional Data
+                      Engineer（2026年12月取得）
+                    </span>
                   </li>
                 </ul>
               </div>
